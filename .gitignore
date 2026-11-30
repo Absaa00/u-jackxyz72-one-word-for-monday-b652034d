@@ -1,0 +1,10 @@
+# Build and runtime artefacts
+__pycache__/
+*.pyc
+/output/
+*.tar.gz
+.bundle/
+# Editor and OS artefacts
+.DS_Store
+*.swp
+*~
