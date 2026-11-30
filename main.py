@@ -28,3 +28,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Finisher revision: single-word deterministic output, stdlib only, no network.
